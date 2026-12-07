@@ -185,7 +185,7 @@ section.words{
   
 @media (min-width: 992px) {
   .words > .words-container > .row  .words-col > .img-container > img{
-    width:125%;
+  
     max-width: 125%;
   }
 }
